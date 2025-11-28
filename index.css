@@ -1,0 +1,12 @@
+.offer-banner {
+    background: linear-gradient(90deg, #ff7f50, #ff4500);
+}
+
+.offer-card {
+    transition: 0.3s;
+}
+
+.offer-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+}
